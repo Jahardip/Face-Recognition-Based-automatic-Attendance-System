@@ -1,0 +1,24 @@
+.dashboard-container {
+  padding: 20px;
+}
+
+.hero-section {
+  padding: 40px 0;
+}
+
+.stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.quick-actions-section {
+  padding: 40px 20px;
+  background: var(--card-bg);
+  border-radius: 20px;
+  margin-bottom: 40px;
+}
